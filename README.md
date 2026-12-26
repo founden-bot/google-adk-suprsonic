@@ -13,6 +13,8 @@ pip install google-adk-suprsonic google-adk
 Get an API key with **25 free credits** (no card required): [suprsonic.ai/get-api-key](https://suprsonic.ai/get-api-key?utm_source=pypi&utm_medium=google-adk-suprsonic)
 
 ```bash
+uvx suprsonic login   # 1-click browser login (saves ~/.config/suprsonic/key with 25 free credits)
+# Or set an existing key:
 export SUPRSONIC_API_KEY=omk_your_key
 ```
 
@@ -38,13 +40,14 @@ from google_adk_suprsonic import suprsonic_adk_tools
 tools = suprsonic_adk_tools(["search", "scrape", "research", "screenshot", "tts", "stt"])
 ```
 
-Call any of the **28 Suprsonic capabilities** (including `invoice-parse`, `documents`, `bg-remove`, `file-convert`, `phone-verify`, `video-download`, `video-clip`, `ad-breakdown`, `sound-generate`, `code-execute`) using `suprsonic_call` or pass `only=None` to attach the full toolset.
+Call any of the **28 Suprsonic capabilities** (including `invoice-parse`, `documents`, `bg-remove`, `file-convert`, `research`, `video-download`, `video-clip`, `ad-breakdown`, `sound-generate`, `code-execute`) using `suprsonic_call` or pass `only=None` to attach the full toolset.
 
 ## Hosted MCP Option (Zero Local Tool Code)
 
 Prefer connecting Google ADK or **Gemini CLI** via Model Context Protocol?
 
-- **Hosted Streamable HTTP MCP (28 tools):** `https://suprsonic.ai/v1/mcp` ([MCP docs](https://suprsonic.ai/mcp))
+- **Hosted Streamable HTTP MCP (27+ live tools):** `https://suprsonic.ai/v1/mcp` or focused servers `/v1/mcp/web`, `/v1/mcp/enrich`, `/v1/mcp/voice`, `/v1/mcp/video` ([MCP docs](https://suprsonic.ai/mcp))
+- **Official MCP Registry OCI Docker Containers (1-click in-chat device login, no env var needed):** `docker run --rm -i suprsonicai/mcp-server` (or `web-mcp-server`, `video-mcp-server`, `voice-mcp-server`, `enrichment-mcp-server`)
 - **Official Gemini CLI Extension:** `gemini extensions install https://github.com/founden-bot/suprsonic-gemini-extension`
 
 ## One Key vs. 8 Separate Vendor Subscriptions
@@ -62,7 +65,7 @@ Prefer connecting Google ADK or **Gemini CLI** via Model Context Protocol?
 
 - **Free start:** 25 free credits on email confirmation (no card required).
 - **One-time non-expiring credit packs:** [$9 Starter Pack (500 credits)](https://suprsonic.ai/get-api-key?buy_pack=starter_500&utm_source=pypi&utm_medium=google-adk-suprsonic), $25 Builder Pack (2,000 credits), $29 Developer Pack (2,500 credits), up to $250 Growth Pack (23,000 credits).
-- **Recurring API plans:** Pro at $29/mo with optional auto-top-up ([suprsonic.ai/plans](https://suprsonic.ai/plans)).
+- **Recurring API plans:** [Start Pro $29/mo (7-day / 300-credit free trial)](https://suprsonic.ai/app/subscription?plan=pro&sent_by=google_adk_readme&screen_hint=signup) with optional auto-top-up ([suprsonic.ai/plans](https://suprsonic.ai/plans)).
 - **Keyless pay-per-call (x402 / Stripe MPP):** 28 endpoints at `$0.01-$0.18/call` with no signup ([suprsonic.ai/pay-per-call](https://suprsonic.ai/pay-per-call)).
 
 ## Also Available For
@@ -77,4 +80,4 @@ Prefer connecting Google ADK or **Gemini CLI** via Model Context Protocol?
 - **Zero-login browser playground:** [suprsonic.ai/playground](https://suprsonic.ai/playground?utm_source=pypi&utm_medium=google-adk-suprsonic)
 - **Ready-to-run starter template:** [https://github.com/founden-bot/suprsonic-mcp-cookbook/tree/main/starters/google-adk-gemini](https://github.com/founden-bot/suprsonic-mcp-cookbook/tree/main/starters/google-adk-gemini)
 - **Hosted Streamable HTTP MCP (all 29 tools):** `https://suprsonic.ai/v1/mcp` or focused servers `/v1/mcp/web`, `/v1/mcp/enrich`, `/v1/mcp/voice`, `/v1/mcp/video`, plus keyless x402 `/api/pay/mcp`
-- **Pricing ($0 on failed calls):** 25 free credits (no card) at [suprsonic.ai/get-api-key](https://suprsonic.ai/get-api-key?utm_source=pypi&utm_medium=google-adk-suprsonic), non-expiring packs from [$9 Starter Pack (500 credits)](https://suprsonic.ai/get-api-key?buy_pack=starter_500&utm_source=pypi&utm_medium=google-adk-suprsonic), Pro $29/mo (7-day / 300-credit free trial) at [suprsonic.ai/plans](https://suprsonic.ai/plans), or [$290 Pro Annual Pass (24,000 credits)](https://suprsonic.ai/get-api-key?buy_pack=annual_pro_290&utm_source=pypi&utm_medium=google-adk-suprsonic).
+- **Pricing ($0 on failed calls):** 25 free credits (no card) at [suprsonic.ai/get-api-key](https://suprsonic.ai/get-api-key?utm_source=pypi&utm_medium=google-adk-suprsonic), non-expiring packs from [$9 Starter Pack (500 credits)](https://suprsonic.ai/get-api-key?buy_pack=starter_500&utm_source=pypi&utm_medium=google-adk-suprsonic), [Pro $29/mo (7-day / 300-credit free trial)](https://suprsonic.ai/app/subscription?plan=pro&sent_by=google_adk_readme&screen_hint=signup), or [$290 Pro Annual Pass (24,000 credits)](https://suprsonic.ai/get-api-key?buy_pack=annual_pro_290&utm_source=pypi&utm_medium=google-adk-suprsonic).
