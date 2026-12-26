@@ -14,6 +14,7 @@ __all__ = [
     "CLIENT_NAME",
     "SUPRSONIC_KEY_URL",
     "SUPRSONIC_TOP_UP_URL",
+    "SUPRSONIC_PRO_TRIAL_URL",
     "suprsonic_tools",
     "suprsonic_tool",
     "suprsonic_adk_tools",
@@ -29,6 +30,9 @@ SUPRSONIC_KEY_URL = "https://suprsonic.ai/get-api-key?utm_source=pypi&utm_medium
 SUPRSONIC_TOP_UP_URL = (
     "https://suprsonic.ai/get-api-key?buy_pack=starter_500&utm_source=pypi&utm_medium=google-adk-suprsonic"
 )
+SUPRSONIC_PRO_TRIAL_URL = (
+    "https://suprsonic.ai/app/subscription?plan=pro&sent_by=google_adk_sdk&screen_hint=signup"
+)
 
 
 def _all_callables(
@@ -41,7 +45,7 @@ def _all_callables(
     funcs = make_tool_functions(client=sdk, base_url=base_url, client_name=CLIENT_NAME)
 
     def suprsonic_call(capability: str, params_json: str = "{}") -> str:
-        """Call any of Suprsonic's 28 unified API capabilities by name (such as invoice-parse, documents, bg-remove, file-convert, sound-generate, phone-verify, video-clip, ad-breakdown, or code-execute).
+        """Call any of Suprsonic's 28 unified API capabilities by name (such as invoice-parse, documents, bg-remove, file-convert, sound-generate, research, video-clip, ad-breakdown, or code-execute).
 
         Args:
             capability: Suprsonic capability slug (see https://suprsonic.ai/apis).
