@@ -1,0 +1,12 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "google-adk-suprsonic",
+  "description": "Official Suprsonic unified API tools for Google Agent Development Kit (google-adk) and Gemini agents: Google Search, Maps, Markdown scraping, B2B enrichment, voice, and video on one API key.",
+  "folders": [
+    "."
+  ],
+  "excludeFolders": [
+    ".git",
+    "__pycache__"
+  ]
+}

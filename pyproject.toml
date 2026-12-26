@@ -1,0 +1,50 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "google-adk-suprsonic"
+version = "0.1.1"
+description = "Suprsonic unified API tools for Google Agent Development Kit (google-adk) and Gemini agents: Google Search, Maps, Markdown web scraping, email verification, company enrichment, TTS voice, transcription, screenshots, and video tools on one API key."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = [
+  "google-adk",
+  "gemini",
+  "gemini-agents",
+  "ai-agents",
+  "web-search-api",
+  "web-scraping-api",
+  "email-verification",
+  "company-enrichment",
+  "text-to-speech",
+  "transcription",
+  "mcp",
+  "suprsonic",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["suprsonic>=0.3.19,<1"]
+
+[project.optional-dependencies]
+adk = ["google-adk>=1.0"]
+
+[project.urls]
+Homepage = "https://suprsonic.ai/integrations/google-adk"
+Pricing = "https://suprsonic.ai/get-api-key?buy_pack=starter_500&utm_source=pypi&utm_medium=google-adk-suprsonic"
+"Hosted MCP" = "https://suprsonic.ai/mcp"
+"Pay-Per-Call" = "https://suprsonic.ai/pay-per-call"
+Documentation = "https://suprsonic.ai/docs/api"
+Repository = "https://github.com/founden-bot/google-adk-suprsonic"
+Playground = "https://suprsonic.ai/playground"
