@@ -17,6 +17,12 @@ export GOOGLE_API_KEY="your_gemini_key"
 export SUPRSONIC_API_KEY="omk_your_suprsonic_key"
 ```
 
+Or install via **Conda / Mamba** ([Anaconda.org](https://anaconda.org/suprsonic/google-adk-suprsonic)):
+
+```bash
+conda install -c suprsonic google-adk-suprsonic
+```
+
 ```python
 import os, requests
 from google.adk.agents import LlmAgent
